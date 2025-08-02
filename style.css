@@ -1,0 +1,144 @@
+body {
+  font-family: 'Segoe UI', Verdana, Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: whitesmoke;
+}
+
+header {
+
+  color: whitesmoke;
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2.5rem;
+}
+
+.about, .selector, .display {
+  margin: 2rem auto;
+  padding: 2rem;
+  background: black;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(128, 128, 255, 0.15);
+  max-width: 700px;
+  backdrop-filter: blur(4px);
+}
+
+.selector label, .selector select {
+  display: block;
+  margin-top: 1rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+select {
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #fdfdff;
+  transition: border 0.3s ease;
+}
+
+select:focus {
+  border-color: #7c4dff;
+  outline: none;
+}
+
+.qn-image {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+iframe {
+  width: 100%;
+  height: 500px;
+  margin-top: 1rem;
+  border-radius: 12px;
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: whitesmoke;
+  background-color: black;
+  margin-top: 3rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .about, .selector, .display {
+    padding: 1rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  select {
+    font-size: 0.95rem;
+  }
+}
+.about:hover, .selector:hover, .display:hover {
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+/* Lightbox full screen */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(2px);
+}
+
+.lightbox img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.lightbox .close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  z-index: 1000;
+  font-weight: bold;
+}
+
+/* Responsive nav (optional for future expansion) */
+@media (max-width: 600px) {
+  .nav-links {
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    display: none;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .navbar.open .nav-links {
+    display: flex;
+  }
+}
